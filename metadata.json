@@ -1,0 +1,6 @@
+{
+  "name": "LawForce English",
+  "description": "Trilingual (EN/RU/UZ) educational app for law enforcement cadets covering vocabulary, Uzbekistan law enforcement bodies, dialogues, quizzes, and training games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
